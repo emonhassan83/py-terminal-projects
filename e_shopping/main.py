@@ -1,3 +1,4 @@
+import utils.session
 from user import UserManager, Customer, Seller
 from product import ProductManager
 from order import OrderManager
